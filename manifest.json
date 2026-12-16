@@ -1,0 +1,10 @@
+{
+  "id": "./index.html", "name": "Yarya Damane", "short_name": "Yarya Damane",
+  "description": "یاریا دامانێ یا ١٦ بەرکان", "lang": "kmr-Arab", "dir": "rtl",
+  "start_url": "./index.html", "scope": "./", "display": "standalone", "orientation": "any",
+  "background_color": "#102725", "theme_color": "#102725", "categories": ["games"],
+  "icons": [
+    {"src":"assets/wood-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"assets/wood-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}

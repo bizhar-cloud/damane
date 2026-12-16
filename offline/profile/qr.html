@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="kmr-Arab" dir="rtl" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#081525" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="application-name" content="Bizhar" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Bizhar" />
+    <title>QR کۆد · Bizhar Rasheed</title>
+    <link rel="icon" type="image/png" sizes="192x192" href="./bizhar-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./bizhar-180.png" />
+    
+    <script src="./preferences.js"></script>
+    <link rel="stylesheet" href="./style.css" />
+    <script defer src="./site-strings.js"></script>
+    <script defer src="./choices.js"></script>
+    <script defer src="./site.js"></script>
+    <script defer src="./qr-code-styling-1.5.0.min.js"></script>
+    <script defer src="./qr-render.js"></script>
+    <script defer src="./qr.js"></script>
+  </head>
+  <body data-page="qr">
+    <div class="site-sky" aria-hidden="true"></div>
+    <a class="skip-link" href="#main" data-i18n="skip">بچۆ بۆ ناڤەروکێ</a>
+    <header class="site-header" id="site-header">
+      <noscript>
+        <nav class="plain-nav">
+          <a href="./index.html">سەرەکی</a>
+          <a href="./about.html">دەربارەی من</a>
+          <a href="./skills.html">شارەزایی</a>
+          <a href="./qr.html">QR کۆد</a>
+          <a href="./contact.html">پەیوەندی</a>
+          <a href="./finder.html">دۆزینەوەیا پەیوەندییان</a>
+        </nav>
+      </noscript>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="panel qr-panel">
+        <h1 data-i18n="qr_title">QR دروستکەرێ پڕۆفیشناڵ</h1>
+        <p class="lead" data-i18n="qr_desc">لینکێ خۆ بنڤیسە، دیزاین بکە و ب کوالێتیەکا بەرز داونلۆد بکە.</p>
+        <form id="qr-form" class="qr-form" novalidate>
+          <div class="field field-wide">
+            <label for="qr-url" data-i18n="qr_lbl_link">لینک (URL)</label>
+            <input
+              id="qr-url"
+              type="url"
+              inputmode="url"
+              dir="ltr"
+              placeholder="https://example.com"
+              autocomplete="url"
+              autocapitalize="none"
+              spellcheck="false"
+              value="https://bizhar-cloud.github.io"
+              aria-describedby="qr-status"
+              required
+            />
+          </div>
+          <div class="field">
+            <label for="qr-dots" data-i18n="qr_lbl_color">ڕەنگێ خاڵان</label>
+            <input id="qr-dots" type="color" value="#059669" aria-describedby="qr-status" />
+          </div>
+          <div class="field">
+            <label for="qr-bg" data-i18n="qr_lbl_bg">ڕەنگێ باکگراوەند</label>
+            <input id="qr-bg" type="color" value="#ffffff" aria-describedby="qr-status" />
+          </div>
+          <div class="field">
+            <label for="qr-style" data-i18n="qr_lbl_style">شێوازێ خاڵان</label>
+            <select id="qr-style">
+              <option value="square" data-i18n="qr_opt_square">چوارگۆشە</option>
+              <option value="dots" data-i18n="qr_opt_dots">خاڵ</option>
+              <option value="rounded" data-i18n="qr_opt_rounded" selected>گۆشێن خڕ</option>
+              <option value="classy" data-i18n="qr_opt_classy">کلاسیک</option>
+            </select>
+          </div>
+          <button class="primary-button generate" type="submit">
+            <span class="icon i-generate" aria-hidden="true"></span>
+            <span data-i18n="qr_btn_gen">دروستکرن</span>
+          </button>
+        </form>
+        <figure class="qr-figure">
+          <div id="qr-preview" class="qr-preview"><span class="icon i-qr" aria-hidden="true"></span></div>
+          <figcaption data-i18n="qrPreview">پێشبینینا QR</figcaption>
+          <bdi id="qr-destination" dir="ltr" hidden></bdi>
+        </figure>
+        <p id="qr-status" role="status" aria-live="polite" aria-atomic="true"></p>
+        <a id="save-png" class="save-link" hidden data-i18n="qrSave">خەزنکرنا PNG</a>
+        <div class="download-grid">
+          <button type="button" class="download-button mint" data-size="1024" disabled>
+            <span class="icon i-download" aria-hidden="true"></span>
+            <span data-i18n="download">داگرتن</span>
+            <bdi class="size">1024 × 1024</bdi>
+          </button>
+          <button type="button" class="download-button mint" data-size="1920" disabled>
+            <span class="icon i-download" aria-hidden="true"></span>
+            <bdi>Full HD</bdi>
+            <bdi class="size">1920 × 1920</bdi>
+          </button>
+          <button type="button" class="download-button" data-size="2560" disabled>
+            <span class="icon i-download" aria-hidden="true"></span>
+            <bdi>2K</bdi>
+            <bdi class="size">2560 × 2560</bdi>
+          </button>
+          <button type="button" class="download-button violet" data-size="4096" disabled>
+            <span class="icon i-download" aria-hidden="true"></span>
+            <bdi>4K</bdi>
+            <bdi class="size">4096 × 4096</bdi>
+          </button>
+        </div>
+        <p class="png-note" data-i18n="pngNote">PNG · وێنە ب کوالێتیەکا بەرز</p>
+        <p class="scan-shortcut"><a data-internal href="./finder.html#scan" data-i18n="scanImage">سکەنکرنا وێنەیەکا QR</a></p>
+      </section>
+    </main>
+  </body>
+</html>

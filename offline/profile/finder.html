@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="kmr-Arab" dir="rtl" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#081525" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="application-name" content="Bizhar" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Bizhar" />
+    <title>دۆزینەوەیا پەیوەندییان · Bizhar Rasheed</title>
+    <link rel="icon" type="image/png" sizes="192x192" href="./bizhar-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./bizhar-180.png" />
+    
+    <script src="./preferences.js"></script>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./finder.css" />
+    <script defer src="./site-strings.js"></script>
+    <script defer src="./finder-strings.js"></script>
+    <script defer src="./choices.js"></script>
+    <script defer src="./site.js"></script>
+    <script defer src="./qr-code-styling-1.5.0.min.js"></script>
+    <script defer src="./qr-render.js"></script>
+    <script defer src="./libphonenumber-1.13.17.min.js"></script>
+    <script defer src="./jsQR-1.4.0.js"></script>
+    <script defer src="./finder-contacts.js"></script>
+    <script defer src="./finder-tools.js"></script>
+    <script defer src="./finder.js"></script>
+  </head>
+  <body data-page="finder">
+    <div class="site-sky" aria-hidden="true"></div>
+    <a class="skip-link" href="#main" data-i18n="skip">بچۆ بۆ ناڤەروکێ</a>
+    <header class="site-header" id="site-header">
+      <noscript>
+        <nav class="plain-nav">
+          <a href="./index.html">سەرەکی</a>
+          <a href="./about.html">دەربارەی من</a>
+          <a href="./skills.html">شارەزایی</a>
+          <a href="./qr.html">QR کۆد</a>
+          <a href="./contact.html">پەیوەندی</a>
+          <a href="./finder.html">دۆزینەوەیا پەیوەندییان</a>
+        </nav>
+      </noscript>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="panel finder-panel" aria-labelledby="finder-title">
+        <div class="finder-heading">
+          <img class="finder-cover" src="./finder-cover.jpg" width="72" height="72" alt="" />
+          <div>
+            <h1 id="finder-title" data-i18n="nav_finder">دۆزینەوەیا پەیوەندییان</h1>
+            <p class="finder-intro" data-i18n="fIntro">پلاتفۆرمەکێ هەلبژێرە و ب ژمارە یان ناڤێ بەکارهێنەری پەیوەندیێ بکە.</p>
+          </div>
+        </div>
+        <fieldset class="finder-platforms">
+          <legend data-i18n="fPlatform">پلاتفۆرم</legend>
+          <div id="platform-list" class="platform-grid"></div>
+        </fieldset>
+        <form id="finder-form" class="finder-form" novalidate>
+          <div class="active-platform">
+            <span class="platform-emblem" aria-hidden="true">
+              <span id="active-icon" class="finder-glyph glyph-whatsapp"></span>
+            </span>
+            <div>
+              <h2 id="platform-title" data-i18n="plat_whatsapp">واتسئاپ</h2>
+              <p id="platform-hint" data-i18n="fPhoneHint">ژمارەیا ناڤخۆیی یان ژمارەیا تەمام ب + بنڤیسە.</p>
+            </div>
+          </div>
+          <div id="phone-fields">
+            <details id="country-picker" class="country-picker">
+              <summary>
+                <span data-i18n="fCountry">وەلات یان هەرێم</span>
+                <bdi id="country-current"></bdi>
+              </summary>
+              <label class="finder-field" for="country-filter">
+                <span data-i18n="fFindCountry">ل وەلاتی ب ناڤ یان ب کۆدی بگەڕێ</span>
+                <input type="search" id="country-filter" autocomplete="off" />
+              </label>
+              <div id="country-list" class="country-list"></div>
+            </details>
+            <div class="phone-row">
+              <label class="finder-field" for="dial">
+                <span data-i18n="fCode">کۆدێ وەلاتی</span>
+                <input
+                  id="dial"
+                  type="tel"
+                  inputmode="tel"
+                  dir="ltr"
+                  value="+964"
+                  maxlength="6"
+                  autocomplete="tel-country-code"
+                />
+              </label>
+              <label class="finder-field" for="finder-phone">
+                <span data-i18n="fPhone">ژمارەیا تەلەفۆنێ</span>
+                <input
+                  id="finder-phone"
+                  type="tel"
+                  inputmode="tel"
+                  dir="ltr"
+                  placeholder="0750 123 4567"
+                  autocomplete="tel"
+                  aria-describedby="platform-hint finder-status"
+                />
+              </label>
+            </div>
+          </div>
+          <label class="finder-field" id="name-field" for="finder-value" hidden>
+            <span id="value-label" data-i18n="fName">ناڤێ بەکارهێنەری</span>
+            <input
+              id="finder-value"
+              type="text"
+              dir="auto"
+              maxlength="2048"
+              autocapitalize="none"
+              spellcheck="false"
+              autocomplete="off"
+              aria-describedby="platform-hint finder-status"
+            />
+          </label>
+          <input id="scan-file" type="file" accept="image/*" hidden />
+          <div class="finder-actions">
+            <button type="submit" class="primary-button" id="finder-go" data-i18n="open_whatsapp">
+              ڤەکرنا چاتێ واتسئاپی
+            </button>
+            <button type="button" class="soft-button" id="copy-contact-link" data-i18n="fCopyLink" disabled>
+              کۆپیکرنا لینکێ
+            </button>
+            <button id="voice" type="button" class="soft-button" data-i18n="fVoice" hidden>نڤیسین ب دەنگی</button>
+            <a class="soft-button" id="save-vcf" data-i18n="fSaveContact" hidden>خەزنکرنا پەیوەندیێ</a>
+          </div>
+          <label id="contact-link-preview" class="finder-field contact-link-field" for="contact-link" hidden>
+            <span data-i18n="fContactLink">لینکێ پەیوەندیێ</span>
+            <input id="contact-link" type="text" dir="ltr" readonly spellcheck="false" autocomplete="off" />
+          </label>
+          <a id="last-link" class="follow-link" rel="noopener noreferrer" data-i18n="fAgain" hidden>ڤەکرنا لینکێ</a>
+        </form>
+        <p class="finder-status" id="finder-status" role="status" aria-live="polite"></p>
+        <section id="scan-result" class="finder-result" aria-labelledby="scan-title" hidden>
+          <h2 id="scan-title" data-i18n="fScanResult">ئەنجامێ سکەنێ</h2>
+          <span id="scan-kind"></span>
+          <pre id="scan-text" dir="auto" tabindex="0"></pre>
+          <div class="finder-actions">
+            <button class="soft-button" id="copy-scan" type="button" data-i18n="fCopy">کۆپیکرن</button>
+            <a class="soft-button" id="open-scan" rel="noopener noreferrer" data-i18n="fAgain" hidden>ڤەکرنا لینکێ</a>
+          </div>
+        </section>
+        <div class="finder-tools">
+          <details id="history-tool">
+            <summary data-i18n="fHistory">مێژوویا لێگەڕینێ</summary>
+            <div class="tool-content">
+              <p id="history-private" data-i18n="fPrivate" hidden>تۆمار تەنێ د ڤێ رۆنشتنێ دا دهێتە پاراستن.</p>
+              <ul class="recent-list" id="recent-list"></ul>
+              <button type="button" class="soft-button" id="clear-recent" data-i18n="fClear">پاقژکرن</button>
+            </div>
+          </details>
+          <details id="card-tool">
+            <summary data-i18n="fCard">کارتا من</summary>
+            <form class="tool-content" id="card-form" novalidate>
+              <label class="finder-field" for="card-value">
+                <span data-i18n="fCardLabel">لینک، ئیمێل یان ژمارەیا تە</span>
+                <input
+                  id="card-value"
+                  type="text"
+                  dir="auto"
+                  maxlength="2048"
+                  autocapitalize="none"
+                  spellcheck="false"
+                  autocomplete="off"
+                  aria-describedby="card-status"
+                />
+              </label>
+              <button class="soft-button" type="submit" data-i18n="fGen">دروستکرنا QR</button>
+              <p class="finder-status" id="card-status" aria-live="polite" role="status"></p>
+              <div id="card-result" class="personal-card" hidden>
+                <img id="card-image" width="240" height="240" alt="" />
+                <a id="card-download" class="soft-button" download="Bizhar-Contact-QR.png" data-i18n="qrSave">خەزنکرنا PNG</a>
+              </div>
+            </form>
+          </details>
+          <details id="finder-settings">
+            <summary data-i18n="fOptions">رێکخستن و پارڤەکرن</summary>
+            <div class="tool-content">
+              <div class="finder-field">
+                <label for="finder-accent" data-i18n="fAccent">رەنگێ ڤی بەشی</label>
+                <select id="finder-accent"></select>
+              </div>
+              <div class="finder-actions">
+                <button class="soft-button" type="button" id="share-finder" data-i18n="fShare">بەلاڤکرن</button>
+                <button class="soft-button" type="button" id="install-finder" data-i18n="fInstall">دامەزراندنا ئەپێ</button>
+              </div>
+              <p id="option-status" role="status" aria-live="polite"></p>
+              <input id="share-value" type="url" dir="ltr" readonly data-label="fShareLink" hidden />
+              <time id="finder-clock" class="finder-clock"></time>
+            </div>
+          </details>
+        </div>
+        <noscript><p>بۆ بکارئینانا ڤی بەشی JavaScript چالاک بکە.</p></noscript>
+      </section>
+    </main>
+  </body>
+</html>

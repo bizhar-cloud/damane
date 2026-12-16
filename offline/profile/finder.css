@@ -1,0 +1,60 @@
+/* Contact Finder */
+body[data-page="finder"] main { max-width: 64rem; align-content: start; }
+.finder-panel { --finder-colour: #00b15c; text-align: start; padding: clamp(1rem, 3.7vw, 2.8rem); }
+.finder-heading, .active-platform { display: flex; align-items: center; gap: 1rem; }
+.finder-heading { margin-block-end: 1.5rem; }
+.finder-heading h1 { font-size: clamp(1.6rem, 4vw, 2.5rem); }
+.finder-cover { flex: none; object-fit: cover; width: clamp(3.4rem, 9vw, 4.5rem); height: auto; aspect-ratio: 1; border-radius: 1rem; }
+.finder-intro, .active-platform p, .finder-clock, #history-private { color: var(--muted); }
+.finder-panel h2 { font-size: 1.14rem; }
+.finder-platforms { margin: 0; padding: 0; border: 0; min-width: 0; }
+.finder-platforms legend, .finder-field > span, .finder-field > label { font-size: .9rem; font-weight: 700; }
+.platform-grid { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: .45rem; margin: .4rem 0 1.1rem; }
+.platform-grid button, .soft-button { display: inline-flex; min-width: 0; min-height: 2.75rem; align-items: center; justify-content: center; gap: .45rem; background: var(--surface); color: var(--main); border: 1px solid var(--line); border-radius: .7rem; padding: .4rem .65rem; font-weight: 650; text-decoration: none; overflow-wrap: anywhere; }
+.platform-grid button { flex-direction: column; line-height: 1.35; font-size: .82rem; }
+.platform-grid [aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); background: var(--hover); }
+.platform-emblem, .platform-tile-icon { display: inline-grid; place-items: center; flex: none; background: #182b3d; border: 2px solid var(--finder-colour); }
+.platform-tile-icon { width: 1.9rem; height: 1.9rem; border-radius: .55rem; }
+.platform-emblem { width: 3.2rem; height: 3.2rem; border-radius: .85rem; font-size: 1.4rem; }
+.finder-form, .finder-result { padding: clamp(.8rem, 2.5vw, 1.5rem); background: var(--surface); border: 1px solid var(--line); border-inline-start: 4px solid var(--finder-colour); border-radius: 1rem; }
+.finder-form .active-platform { margin-block-end: .85rem; }
+.finder-field { display: grid; min-width: 0; gap: .25rem; }
+.finder-panel input:not([type=file]), .finder-panel select { width: 100%; min-width: 0; min-height: 2.8rem; padding: .45rem .7rem; color: var(--main); background: var(--panel); border: 1px solid var(--line); border-radius: .65rem; }
+.finder-panel [aria-invalid="true"] { outline: 2px solid var(--warning); }
+.phone-row { display: grid; grid-template-columns: minmax(5.6rem,.34fr) minmax(0,1fr); gap: .7rem; }
+.finder-panel summary { cursor: pointer; font-weight: 700; min-height: 2.75rem; padding-block: .5rem; }
+.country-picker { margin-block-end: .5rem; }
+.country-picker summary bdi { color: var(--accent); margin-inline-start: .6rem; }
+.country-list { max-height: 12rem; overflow: auto; margin-block: .5rem; overscroll-behavior: contain; }
+.country-list button { display: flex; justify-content: space-between; gap: .7rem; width: 100%; text-align: start; padding: .45rem .7rem; border: 0; border-block-end: 1px solid var(--line); color: var(--main); background: var(--panel); min-height: 2.7rem; }
+.finder-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-block-start: .8rem; }
+.contact-link-field { margin-block-start: .7rem; }
+#copy-contact-link:disabled { opacity: .55; cursor: default; }
+.follow-link { display: inline-block; margin-block-start: .6rem; }
+.finder-status:empty, #option-status:empty { display: none; }
+.finder-status:not(:empty), #option-status:not(:empty) { margin-block: .6rem; }
+.finder-status[data-kind="error"] { color: var(--warning); }
+.finder-result { margin-block: .8rem; }
+.finder-result pre { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 12rem; overflow: auto; font: inherit; user-select: text; }
+.finder-tools { display: grid; gap: .5rem; margin-block-start: 1rem; }
+.finder-tools > details { background: var(--surface); border: 1px solid var(--line); border-radius: .8rem; padding-inline: .85rem; }
+.tool-content { display: grid; gap: .65rem; padding-block: .35rem .95rem; }
+.tool-content .finder-actions { margin-block-start: 0; }
+.tool-content > button,.personal-card a { justify-self: start; }
+.recent-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; }
+.recent-list li { padding: .65rem; border-inline-start: 2px solid var(--line); overflow-wrap: anywhere; }
+.recent-list li bdi { display: block; margin-block: .15rem .4rem; }
+.recent-list .finder-field > span { font-size: .82rem; }
+.personal-card { display: grid; justify-items: start; gap: .5rem; }
+.personal-card img { max-width: 100%; height: auto; }
+.finder-clock { font-size: .86rem; }
+@media (hover:hover) { .finder-panel button:enabled:hover, .finder-panel a.soft-button:hover { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); } }
+@media (max-width: 36rem) { .platform-grid { grid-template-columns: repeat(3, minmax(0,1fr)); } }
+@media (min-width: 23.01rem) and (max-width: 36rem) {
+  .platform-grid button:last-child { grid-column: 1 / -1; flex-direction: row; }
+}
+@media (max-width: 23rem) { .platform-grid { grid-template-columns: repeat(2, minmax(0,1fr)); } .active-platform,.finder-heading { gap: .55rem; } }
+.copy-text { position: fixed; inset-block-start: 0; inset-inline-start: -10000px; }
+
+/* Platform icons */
+.finder-glyph { display: inline-block; flex: none; width: 1.4em; height: 1.4em; }
