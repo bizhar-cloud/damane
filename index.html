@@ -1,161 +1,89 @@
-<!DOCTYPE html>
-<html lang="en" dir="ltr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-    <meta name="theme-color" content="#1b2735">
-    
-    <title>Dam Game</title>
-    
-    <link rel="stylesheet" href="style.css">
-    <link rel="manifest" href="manifest.json">
-    <link rel="icon" href="https://i.postimg.cc/gcZg7rDq/IMG-7635.jpg" type="image/jpeg">
-    <link rel="apple-touch-icon" href="https://i.postimg.cc/gcZg7rDq/IMG-7635.jpg">
-</head>
-<body data-theme="neon">
+<!doctype html>
+<html lang="kmr-Arab" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#102725"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Yarya Damane">
+<title>Yarya Damane</title><link rel="manifest" href="manifest.json"><link rel="icon" type="image/x-icon" href="assets/Yarya_Damane.ico"><link rel="apple-touch-icon" sizes="180x180" href="assets/wood-apple-180.png"><link rel="stylesheet" href="style.css">
+<script defer src="release.js"></script><script defer src="refresh.js"></script><script defer src="config.js"></script><script defer src="languages.js"></script><script defer src="engine.js"></script><script defer src="ai.js"></script><script defer src="assets/nacl-fast.min.js"></script><script defer src="firebase-rooms.js"></script><script defer src="table-room.js"></script><script defer src="script.js"></script></head>
+<body data-theme="wood"><svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true"><defs><symbol id="i-pencil" viewBox="0 0 24 24"><path d="m15 5 4 4M4 20l4-1 12-12a2.8 2.8 0 0 0-4-4L4 15z"/></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 7h14M5 17h14"/></symbol><symbol id="i-cpu" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.1"/><path d="M2.5 20v-2.4a6.5 6.5 0 0 1 13 0V20M16 5.2a3 3 0 0 1 0 5.8m2 2.5a5.7 5.7 0 0 1 3.5 5.3V20"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M3 4.5c3.3-1 6-.6 9 1.4 3-2 5.7-2.4 9-1.4v14.8c-3.4-1-6-.7-9 1.2-3-1.9-5.6-2.2-9-1.2zM12 6v14"/></symbol><symbol id="i-sliders" viewBox="0 0 24 24"><path d="M3 6h6m4 0h8M3 12h11m4 0h3M3 18h3m4 0h11"/><circle cx="11" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></symbol><symbol id="i-chev" viewBox="0 0 24 24"><path d="m8 4 8 8-8 8"/></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12 5 5 10-11"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6.8V12l3.8 2.3"/></symbol><symbol id="i-timer" viewBox="0 0 24 24"><circle cx="12" cy="14" r="7.8"/><path d="M12 10.3V14m-2-12h4m-2 0v3.8m6.3 2 1.6-1.8"/></symbol><symbol id="i-stack" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3.2"/><path d="M4 6v4.1c0 1.8 3.6 3.2 8 3.2s8-1.4 8-3.2V6M4 12.2v3c0 1.9 3.6 3.4 8 3.4s8-1.5 8-3.4v-3"/></symbol><symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V3c4-2.5 8 2.8 14 0v10c-5.5 2.8-10-2.6-14 0"/></symbol><symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="m7 4 13 8-13 8z"/></symbol><symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h4"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol><symbol id="i-crown" viewBox="0 0 24 24"><path d="M3 7l5 4 4-7 4 7 5-4-2 11H5zM6 21h12"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7M5 9v12h14V9M10 21v-7h4v7"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol><symbol id="i-trophy" viewBox="0 0 24 24"><path d="M7 3h10v6c0 4-2 7-5 7s-5-3-5-7zM7 5H3v2c0 3 1.8 5 5 5m9-7h4v2c0 3-1.8 5-5 5M12 16v4m-4 1h8"/></symbol><symbol id="i-door" viewBox="0 0 24 24"><path d="M4 21V4h12v4m0 8v5H4m6-9h11m-4-4 4 4-4 4"/></symbol><symbol id="i-bingo" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 8h1m6 0h1m-5 4h1m-4 4h1m6 0h1"/></symbol><symbol id="i-out" viewBox="0 0 24 24"><path d="M13 4h7v7m0-7L10 14m7-1v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h6"/></symbol><symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.8-7 10-7 10 7 10 7-3.8 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-handshake" viewBox="0 0 24 24"><path d="m2 7 4-2 3 1.5M2 7l2 7 2 1m12-10 4 2-2 7-2 1M18 5l-4-1-3 1.2-4.2 4.1c-.7 1.1.8 2.5 2 1.7l3-2 5.7 5.4a1.7 1.7 0 0 1-2.3 2.4l-3.4-3.1m3.8 3.4a1.7 1.7 0 0 1-2.7 1.2l-2.6-2.3m2.6 2.3c-.8 1.2-1.8 1.4-2.9.5L6 15m4 3.8c-.8.9-1.6.8-2.4.1L4 15.4"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M20.5 11.4a8.6 8.6 0 0 1-8.8 8.1c-1.2 0-2.4-.2-3.5-.6l-5 1.4 1.1-4.2a8.2 8.2 0 0 1-1.4-4.7 8.7 8.7 0 0 1 17.6 0Z"/><path d="M7.5 11.4h.1m4 0h.1m4 0h.1" stroke-width="2.5"/></symbol>
+<symbol id="i-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 14.5a4.8 4.8 0 0 0 8 0M8.5 9h.1m6.8 0h.1"/></symbol>
+<symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 3.5 10.4l6.2 2.6L12.4 20 21 3Z M9.7 13 21 3"/></symbol></defs></svg>
+<header class="site-header"><div class="header-inner">
+<div class="brand"><img src="assets/wood-mark.png" width="44" height="44" alt=""><div><b dir="ltr">Yarya Damane</b><span data-i18n="lobby" id="page-label"></span></div></div>
+<div class="appearance-tools header-pickers"><button type="button" class="appearance-trigger" id="language" data-picker="language" aria-haspopup="dialog" aria-expanded="false" aria-controls="appearance-dialog"><span class="language-flag" data-flag="krd" aria-hidden="true"></span><span class="picker-value" dir="auto"></span><svg class="icon" aria-hidden="true"><use href="#i-down"></use></svg></button><button type="button" class="appearance-trigger" id="theme" data-picker="theme" aria-haspopup="dialog" aria-expanded="false" aria-controls="appearance-dialog"><span class="board-swatch" aria-hidden="true"></span><span class="picker-value" dir="auto"></span><svg class="icon" aria-hidden="true"><use href="#i-down"></use></svg></button></div>
+<nav class="tools">
+<button class="icon-button" id="rules" data-hint="rules"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></button><button class="icon-button" id="settings" data-hint="settings"><svg class="icon" aria-hidden="true"><use href="#i-sliders"></use></svg></button></nav></div></header>
+<main>
+<section id="lobby" class="lobby-layout">
+<article class="showcase"><div class="hero-inner"><div class="hero-heading"><div class="ornament" aria-hidden="true"><i></i><span>✦</span><i></i></div>
+<h1 dir="ltr">Yarya <em>Damane</em></h1><p data-i18n="heroLine"></p></div><div class="display-board-stage" aria-hidden="true"><div class="display-board"><div id="mini-board"></div></div></div></div>
+<div class="specs"><div><svg class="icon" aria-hidden="true"><use href="#i-stack"></use></svg><span><b dir="ltr">16</b><small data-i18n="stonesPer"></small></span></div><button type="button" class="clock-spec" data-edit-clock="matchMinutes" aria-haspopup="dialog" aria-controls="clock-dialog"><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg><span><b id="spec-matchMinutes" dir="ltr">20</b><small data-i18n="minutesMatch"></small></span><svg class="clock-pencil icon" aria-hidden="true"><use href="#i-pencil"></use></svg></button><button type="button" class="clock-spec" data-edit-clock="turnSeconds" aria-haspopup="dialog" aria-controls="clock-dialog"><svg class="icon" aria-hidden="true"><use href="#i-timer"></use></svg><span><b id="spec-turnSeconds" dir="ltr">20</b><small data-i18n="secondsTurn"></small></span><svg class="clock-pencil icon" aria-hidden="true"><use href="#i-pencil"></use></svg></button></div></article>
+<section class="lobby-panel"><h2 data-i18n="chooseMode"></h2><div class="mode-list"><button type="button" class="mode-row" data-mode="online" aria-pressed="true"><span class="mode-icon online"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg></span><span class="mode-copy"><b data-i18n="online"></b><small data-i18n="onlineDesc"></small></span><span class="radio-dot"></span></button><button type="button" class="mode-row" data-mode="ai" aria-pressed="false"><span class="mode-icon ai"><svg class="icon" aria-hidden="true"><use href="#i-cpu"></use></svg></span><span class="mode-copy"><b data-i18n="ai"></b><small data-i18n="aiDesc"></small></span><span class="radio-dot"></span></button><button type="button" class="mode-row" data-mode="local" aria-pressed="false"><span class="mode-icon local"><svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg></span><span class="mode-copy"><b data-i18n="local"></b><small data-i18n="localDesc"></small></span><span class="radio-dot"></span></button></div>
+<button class="resume" id="resume" hidden><svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg><span data-i18n="resume"></span></button>
+<form id="setup" novalidate>
+<section id="online-fields"><div class="segmented"><button id="host-tab" type="button" aria-pressed="true"><span data-i18n="create"></span></button><button id="join-tab" type="button" aria-pressed="false"><span data-i18n="join"></span></button></div>
+<div class="fields room-identity"><label><span data-i18n="yourName"></span><input id="name" autocomplete="nickname" maxlength="24" dir="auto" data-ph="nameExample"></label>
+<label id="room-field" hidden><span data-i18n="roomCode"></span><input id="room-input" dir="ltr" autocapitalize="characters" autocomplete="off" spellcheck="false" maxlength="12" data-ph="roomHint" aria-describedby="join-hint"></label></div>
+<p id="join-hint" data-i18n="roomJoinHelp" hidden></p></section>
+<div id="ai-fields" hidden><label><span data-i18n="difficulty"></span></label><div class="segmented levels"><button type="button" data-level="strong" data-i18n="strong"></button><button type="button" data-level="medium" data-i18n="medium"></button><button type="button" data-level="easy" data-i18n="easy"></button></div></div>
+<div class="fields" id="local-fields" hidden><label><span data-i18n="player1"></span><input id="local1" maxlength="24" dir="auto" data-ph="optional"></label><label><span data-i18n="player2"></span><input id="local2" maxlength="24" dir="auto" data-ph="optional"></label></div>
+<button type="button" id="setup-clock" class="clock-summary" data-edit-clock="matchMinutes" aria-haspopup="dialog" aria-controls="clock-dialog" hidden><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg><span data-i18n="gameTimes"></span><b id="clock-summary-value"></b><svg class="icon" aria-hidden="true"><use href="#i-pencil"></use></svg></button>
+<p class="error" id="form-error" role="alert" hidden></p><button id="submit" class="primary" type="submit"><span></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button></form></section></section>
+<section id="waiting" class="single-panel" hidden><div class="waiting-icon"><svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg></div><h2 data-i18n="waiting"></h2><p id="wait-hint" data-i18n="shareCode"></p><label data-i18n="roomCode"></label><output dir="ltr" id="wait-code" aria-live="polite"></output><div class="invite-actions"><button type="button" class="primary" id="copy-room"><svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg><span data-i18n="copy"></span></button><button type="button" class="flat" id="share-room">
+<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4m-6.8 7 6.8 4"/></svg>
+<span data-i18n="shareRoom"></span></button></div>
+<div id="invite-box" hidden><input id="invitation" readonly dir="auto" data-hint="shareRoom"><button id="copy-invitation" type="button" class="flat" data-i18n="copyInvite"></button></div><p class="error" id="wait-msg" role="status" hidden></p><button id="wait-lobby" class="flat" data-i18n="lobby"></button> <button id="cancel-room" class="flat"><span data-i18n="cancelRoom"></span></button></section>
+<section id="match" class="match" hidden>
+<div class="match-meta"><span class="mode-pill" id="match-mode"></span><button type="button" class="room-tag" id="room-tag" hidden><span data-i18n="roomCode"></span> · <bdi id="table-code" dir="ltr"></bdi></button><button type="button" class="audience-trigger" id="audience-button" aria-haspopup="dialog" aria-controls="audience-dialog" hidden><svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg><span dir="ltr" id="audience-count">0</span></button><button class="icon-button" id="table-settings" data-hint="settings"><svg class="icon" aria-hidden="true"><use href="#i-sliders"></use></svg></button><button class="text-btn" id="to-lobby"><svg class="icon" aria-hidden="true"><use href="#i-home"></use></svg><span data-i18n="lobby"></span></button></div>
+<div class="scoreboard"><div class="player" id="player-1"><div class="portrait"><span class="avatar" dir="auto"></span><span class="seconds" dir="ltr"></span></div><div class="player-data"><b class="player-name" dir="auto"></b><div class="material"><span class="count" dir="ltr">16</span><span class="misses" aria-hidden="true"><i></i><i></i><i></i></span></div></div></div><span class="versus" dir="ltr" aria-hidden="true">VS</span><div class="player" id="player-2"><div class="portrait"><span class="avatar" dir="auto"></span><span class="seconds" dir="ltr"></span></div><div class="player-data"><b class="player-name" dir="auto"></b><div class="material"><span class="count" dir="ltr">16</span><span class="misses" aria-hidden="true"><i></i><i></i><i></i></span></div></div></div></div>
+<div class="turn-box"><div id="turn-status" aria-live="polite"></div><div class="turn-track" aria-hidden="true"><i id="turn-fill"></i></div></div>
+<div class="wood-frame"><div class="board-toolbar"><span class="match-clock"><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg><time id="match-clock" dir="ltr">20:00</time></span><span class="wood-emblem" aria-hidden="true">✦</span><div class="board-actions"><button type="button" class="flag-btn" id="offer-draw" data-hint="offerDraw" hidden><svg class="icon" aria-hidden="true"><use href="#i-handshake"></use></svg></button><button class="flag-btn" id="resign" data-hint="resign"><svg class="icon" aria-hidden="true"><use href="#i-flag"></use></svg></button></div></div>
+<div id="board" role="group" data-hint="board" dir="ltr"></div><div class="frame-inlay" aria-hidden="true"></div></div>
+<p class="draw-notice" id="draw-notice" role="status" hidden></p>
+<div class="game-foot"><span class="play-hint" id="play-hint"></span><div class="appearance-tools landscape-pickers"><button type="button" class="appearance-trigger" data-picker="language" aria-haspopup="dialog" aria-expanded="false" aria-controls="appearance-dialog"><span class="language-flag" data-flag="krd" aria-hidden="true"></span><span class="picker-value" dir="auto"></span><svg class="icon" aria-hidden="true"><use href="#i-down"></use></svg></button><button type="button" class="appearance-trigger" data-picker="theme" aria-haspopup="dialog" aria-expanded="false" aria-controls="appearance-dialog"><span class="board-swatch" aria-hidden="true"></span><span class="picker-value" dir="auto"></span><svg class="icon" aria-hidden="true"><use href="#i-down"></use></svg></button></div></div>
+<section id="table-chat" aria-labelledby="chat-title" hidden>
+  <h2 id="chat-title"><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg><span data-i18n="tableChat"></span></h2>
+  <ol id="chat-log" role="log" aria-live="polite" aria-relevant="additions" tabindex="0"></ol>
+  <form id="chat-form"><button type="button" class="chat-icon" id="emoji-toggle" aria-controls="emoji-choices" aria-expanded="false" data-hint="emoji"><svg class="icon" aria-hidden="true"><use href="#i-smile"></use></svg></button>
+    <input id="chat-input" type="text" dir="auto" inputmode="text" enterkeyhint="send" autocomplete="off" data-ph="writeMessage" data-hint="writeMessage">
+    <button class="chat-icon" id="chat-send" type="submit" data-hint="sendMessage"><svg class="icon" aria-hidden="true"><use href="#i-send"></use></svg></button></form>
+  <div id="emoji-choices" role="group" hidden></div>
+  <p id="chat-error" class="error" role="status" hidden></p>
+</section></section></main>
+<dialog id="dialog"><div class="dialog-head"><h2 id="dialog-title"></h2><button class="icon-button" id="dialog-close" data-hint="close"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button></div>
+<div id="rules-content" class="rules-content" hidden><p data-i18n="setupRule"></p><p data-i18n="captureRule"></p><p data-i18n="kingRule"></p><p data-i18n="timeRule"></p><p data-i18n="endRule"></p></div>
+<div id="settings-content" class="setting-list" hidden><button type="button" class="appearance-trigger setting-button" data-picker="theme" aria-haspopup="dialog" aria-expanded="false" aria-controls="appearance-dialog"><span class="board-swatch" aria-hidden="true"></span><span data-i18n="theme"></span><span class="picker-value" dir="auto"></span><svg class="icon" aria-hidden="true"><use href="#i-down"></use></svg></button><button class="setting-button" id="sound-toggle"><svg class="icon" aria-hidden="true"><use href="#i-sound"></use></svg><span data-i18n="sound"></span><b id="sound-state"></b></button><button class="setting-button" id="install"><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg><span data-i18n="install"></span></button><p id="install-help" data-i18n="installHelp" hidden></p>
+<div class="photo-row"><label class="photo-label"><span class="photo-preview" id="photo-preview" aria-hidden="true"></span><span><span data-i18n="photo"></span> · <small data-i18n="optional"></small></span><input type="file" accept="image/*" id="photo-input"></label><button id="remove-photo" data-hint="removePhoto" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button></div>
 
-    <div id="floating-bg"></div>
-
-    <div class="game-wrapper">
-
-        <div id="start-screen">
-            <button id="start-btn-main" class="btn-3d start-3d" onclick="startGame()" data-i18n="startBtn">▶ دەستپێکرن</button>
-            <button id="menu-btn-main" class="btn-3d menu-3d" onclick="toggleMenu()" data-i18n="menuBtn">⚙️ ڕێکخستن</button>
-        </div>
-        
-        <div id="game-screen" class="hidden-screen">
-            
-            <div class="player-info p2-area">
-                <button class="icon-menu-btn" onclick="toggleMenu()" title="ڕێکخستن">⚙️</button>
-                <div class="status-indicator p2-status" id="status2" data-i18n="statusTurn2">دۆرە یا یاریزانێ دووێ یە</div>
-                <div class="score p2-score">
-                    <span data-i18n="player2">یاریزان ٢</span>: <span id="score2">0</span>
-                    <div class="timer" id="timer2"></div>
-                </div>
-            </div>
-            
-            <div id="board"></div>
-            
-            <div class="player-info p1-area">
-                <div class="score p1-score">
-                    <span data-i18n="player1">یاریزان ١</span>: <span id="score1">0</span>
-                    <div class="timer" id="timer1"></div>
-                </div>
-                <div class="status-indicator p1-status active-status" id="status1" data-i18n="statusTurn1">دۆرە یا یاریزانێ ئێکێ یە</div>
-                <button class="icon-menu-btn" onclick="toggleMenu()" title="ڕێکخستن">⚙️</button>
-            </div>
-            
-        </div>
-    </div>
-
-    <div id="settings-modal" class="hidden">
-        <div class="modal-content settings-content">
-            <h2 data-i18n="menuTitle">⚙️ ڕێکخستنێن یاریێ</h2>
-            
-            <div class="setting-group">
-                <label data-i18n="langLabel">🌐 زمان (Language):</label>
-                <select id="lang-selector" onchange="changeLanguage()">
-                    <option value="ku-badini">کوردی (بادینی)</option>
-                    <option value="ku-sorani">کوردی (سۆرانی)</option>
-                    <option value="fa">فارسی</option>
-                    <option value="ar">العربية</option>
-                    <option value="tr">Türkçe</option>
-                    <option value="en">English</option>
-                </select>
-            </div>
-
-            <div class="setting-group">
-                <label data-i18n="modeLabel">🎮 شێوازێ یاریکرنێ:</label>
-                <select id="game-mode" onchange="handleSettingChange()">
-                    <option value="pvp" data-i18n="modePvp">دگەل هەڤالی د ئێک مۆبایل دا</option>
-                    <option value="pve" data-i18n="modePve">دژی کۆمپیوتەری (AI)</option>
-                    <option value="online" data-i18n="modeOnline">یاریکرن ب ئۆنلاین (Online)</option>
-                </select>
-                <select id="ai-difficulty" onchange="handleSettingChange()" style="display:none; margin-top:5px;">
-                    <option value="easy" data-i18n="diffEasy">AI: زەعیف</option>
-                    <option value="normal" selected data-i18n="diffNormal">AI: نۆرمال</option>
-                    <option value="hard" data-i18n="diffHard">AI: ب زەحمەت</option>
-                </select>
-            </div>
-
-            <div class="setting-group">
-                <label data-i18n="timeLabel">⏳ دەمێ یاریکرنێ:</label>
-                <div style="display: flex; gap: 10px;">
-                    <select id="timer-setting" onchange="handleSettingChange()" style="flex: 1;">
-                        <option value="unlimited" selected data-i18n="timeUnlimited">دەم: بێسنوور (ئازاد)</option>
-                        <option value="custom" data-i18n="timeCustom">دەم: دیارکری (خولەک)</option>
-                    </select>
-                    <input type="number" id="timer-minutes" min="1" max="60" value="5" onchange="handleSettingChange()" style="display:none; width: 70px;">
-                </div>
-            </div>
-
-            <div class="setting-group">
-                <label data-i18n="themeLabel">🎨 ثێم و دیزاینا یاریێ:</label>
-                <select id="theme-selector" onchange="changeTheme()">
-                    <option value="neon" data-i18n="themeNeon">١. نیۆن (Neon)</option>
-                    <option value="wood" data-i18n="themeWood">٢. دارین (Wood)</option>
-                    <option value="gold" data-i18n="themeGold">٣. زێڕین (Gold)</option>
-                    <option value="dark" data-i18n="themeDark">٤. تاریک (Dark)</option>
-                    <option value="ocean" data-i18n="themeOcean">٥. دەریایی (Ocean)</option>
-                    <option value="cyber" data-i18n="themeCyber">٦. سایبەرپانک (Cyber)</option>
-                    <option value="forest" data-i18n="themeForest">٧. دارستان (Forest)</option>
-                    <option value="vintage" data-i18n="themeVintage">٨. کەڤنار (Vintage)</option>
-                    <option value="lava" data-i18n="themeLava">٩. ئاگرین (Lava)</option>
-                    <option value="royal" data-i18n="themeRoyal">١0. شاهانە (Royal)</option>
-                </select>
-            </div>
-
-            <div class="action-buttons-grid">
-                <button id="mute-btn" class="action-btn" onclick="toggleMute()" data-i18n="soundOn">🔊 دەنگ</button>
-                <button id="restart-btn" class="action-btn" onclick="resetGame(true)" data-i18n="restartBtn">🔄 نوی کرنەڤە</button>
-                <button id="install-btn" class="action-btn" style="display:none;" onclick="installApp()" data-i18n="installBtn">📥 دابەزاندن</button>
-            </div>
-
-            <button onclick="toggleMenu()" class="action-btn close-menu-btn" data-i18n="closeBtn">❌ گرتن</button>
-        </div>
-    </div>
-
-    <div id="online-modal" class="hidden">
-        <div class="modal-content online-content">
-            <h2 data-i18n="onlinePlayTitle">🌐 یاریکرن ب ئۆنلاین</h2>
-            
-            <div class="online-options">
-                <button id="btn-show-host" class="action-btn host-btn" onclick="showHostUI()" data-i18n="hostGame">دروستکرنا ژوورێ (Host)</button>
-                <button id="btn-show-join" class="action-btn join-btn" onclick="showJoinUI()" data-i18n="joinGame">چوونە ژوور (Client)</button>
-            </div>
-
-            <div id="host-ui" style="display: none;">
-                <p data-i18n="yourRoomCode" style="color: #fff; font-size: 1.1rem; margin-bottom: 5px;">کۆدێ ژوورا تە ئەڤەیە:</p>
-                <div class="room-code-display" id="display-room-code">----</div>
-                <p class="waiting-text" data-i18n="waitPlayer">چاڤەڕێی یاریزانێ ٢ یە...</p>
-                <button class="action-btn close-menu-btn" onclick="cancelOnline()" data-i18n="cancelBtn" style="margin-top: 15px;">پاشگەزبوون</button>
-            </div>
-
-            <div id="join-ui" style="display: none;">
-                <p data-i18n="enterRoomCode" style="color: #fff; font-size: 1.1rem; margin-bottom: 5px;">کۆدێ ژوورێ ل ڤێرە بنڤیسە:</p>
-                <input type="text" id="join-code-input" placeholder="کۆدێ ژوورێ بنڤیسە">
-                <button class="action-btn start-join-btn" onclick="joinRoom()" data-i18n="joinRoomBtn">چوونە ژوور</button>
-                <button class="action-btn close-menu-btn" onclick="cancelOnline()" data-i18n="cancelBtn" style="margin-top: 15px;">پاشگەزبوون</button>
-            </div>
-        </div>
-    </div>
-
-    <div id="game-over-modal" class="hidden">
-        <div class="modal-content">
-            <h2 id="winner-text">سەرکەفتن!</h2>
-            <button onclick="resetGame(true)" data-i18n="restartBtn">یارییەکا نوی</button>
-        </div>
-    </div>
-
-    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
-    <script src="script.js"></script>
-    <script>
-        if ('serviceWorker' in navigator) {
-            window.addEventListener('load', () => {
-                navigator.serviceWorker.register('sw.js');
-            });
-        }
-    </script>
-</body>
-</html>
+<p id="offline-readiness" role="status"></p>
+<a class="setting-button companion-link" id="bingo-link" href="https://bizhar-cloud.github.io/bizhar_bingo/" data-companion="bingo">
+  <svg class="icon" aria-hidden="true"><use href="#i-bingo"></use></svg><span data-i18n="bingo"></span><svg class="icon" aria-hidden="true"><use href="#i-out"></use></svg>
+</a>
+<a class="setting-button companion-link" id="author-link" href="https://bizhar-cloud.github.io/BizharRasheed/" data-companion="profile">
+  <svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg>
+  <span class="companion-label"><span id="about-title" data-i18n="about"></span><small><span data-i18n="createdBy"></span> <bdi data-i18n="creator"></bdi></small></span>
+  <svg class="icon" aria-hidden="true"><use href="#i-out"></use></svg>
+</a>
+<p id="link-status" role="status" hidden></p></div>
+<div id="resign-content" hidden><p data-i18n="confirmResign"></p><div class="dialog-actions"><button id="continue" class="flat"><span data-i18n="stay"></span></button><button id="confirm-resign" class="danger"><span data-i18n="resign"></span></button></div></div>
+<div id="result-content" class="result" hidden><span class="result-medal"><svg class="icon" aria-hidden="true"><use href="#i-trophy"></use></svg></span><h3 id="result-winner"></h3><p id="result-reason"></p><button id="new-game" class="primary"><span data-i18n="newGame"></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button></div>
+</dialog>
+<dialog id="audience-dialog" aria-labelledby="audience-title"><div class="dialog-head"><h2 id="audience-title" data-i18n="spectators"></h2><button type="button" class="icon-button" id="audience-close" data-hint="close"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button></div>
+  <ul id="audience-list"></ul><p id="audience-empty" data-i18n="noSpectators"></p></dialog>
+<dialog id="draw-dialog" aria-labelledby="draw-title" aria-describedby="draw-question">
+  <div class="draw-emblem"><svg class="icon" aria-hidden="true"><use href="#i-handshake"></use></svg></div>
+  <h2 id="draw-title" data-i18n="drawOffer"></h2><p id="draw-parties"></p><p id="draw-question" data-i18n="drawQuestion"></p>
+  <p id="draw-error" role="status" class="error" hidden></p>
+  <div id="draw-offline" hidden><p role="status" data-i18n="reconnecting"></p><button class="flat" id="draw-close" type="button" data-i18n="close"></button></div>
+  <div class="draw-actions"><button type="button" class="primary" id="draw-yes" data-i18n="yes"></button><button type="button" class="flat" id="draw-no" data-i18n="no"></button></div>
+</dialog>
+<dialog id="clock-dialog" aria-labelledby="clock-title"><div class="dialog-head"><h2 id="clock-title" data-i18n="gameTimes"></h2><button type="button" id="clock-close" class="icon-button" data-hint="close"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button></div>
+<form id="clock-form" novalidate><div class="fields clock-fields"><label for="match-minutes"><span data-i18n="minutesMatch"></span><input id="match-minutes" type="text" inputmode="numeric" autocomplete="off" dir="ltr" aria-describedby="clock-limits"></label><label for="turn-seconds"><span data-i18n="secondsTurn"></span><input id="turn-seconds" type="text" inputmode="numeric" autocomplete="off" dir="ltr" aria-describedby="clock-limits"></label></div>
+<p id="clock-limits" data-i18n="clockLimits"></p><p class="error" id="clock-error" data-i18n="invalidClock" role="alert" hidden></p><button class="primary" type="submit" data-i18n="applyClock"></button></form></dialog>
+<dialog id="appearance-dialog" aria-labelledby="appearance-title">
+  <div class="picker-head"><h2 id="appearance-title"></h2><button type="button" class="icon-button" id="picker-close" data-hint="close"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button></div>
+  <div id="picker-options" role="group" aria-labelledby="appearance-title"></div>
+</dialog>
+<dialog id="companion-dialog" aria-labelledby="companion-title"><div class="companion-top"><h2 id="companion-title"></h2><button type="button" id="close-companion" class="flat" data-i18n="returnGame"></button></div><iframe id="companion-frame" title="Bingo" referrerpolicy="no-referrer" allow="fullscreen; microphone; camera; clipboard-write; web-share" allowfullscreen></iframe></dialog>
+<div id="toast" role="status" hidden></div></body></html>
