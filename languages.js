@@ -15,7 +15,7 @@ globalThis.DamaneLanguages = {
     "local": "دوو یاریکەر ل ئێک ئامێری",
     "localDesc": "مۆبایلێ بدە هەڤالێ خۆ پشتی هەر دورەکێ",
     "create": "ژوورەکێ چێکە",
-    "join": "هەرە د ژورەکێ دا",
+    "join": "هەرە د ژوورێ دا",
     "yourName": "ناڤێ تە",
     "nameExample": "ناڤێ خۆ بنڤیسە",
     "roomCode": "کۆدێ ژوورێ",
