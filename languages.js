@@ -4,7 +4,7 @@ globalThis.DamaneLanguages = {
     "lobby": "لیستا یاریێ",
     "table": "مێزا یاریێ",
     "heroLine": "یاریا دامانێ یا ١٦ بەرکان",
-    "stonesPer": "بەرک بو هەر یاریکەر",
+    "stonesPer": "بەرک بو هەر یاریکەرەکی",
     "minutesMatch": "خولەک بو یاریێ",
     "secondsTurn": "چركە بو دورێ",
     "chooseMode": "شێوازێ یاریێ هەلبژێرە",
